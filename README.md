@@ -11,8 +11,8 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="img/dark/s01-r3.svg"/><img src="img/s01-r3.svg" alt="01 — whoami"/></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="img/dark/whoami-r5.svg"/><img src="img/whoami-r5.svg" alt="About Arnav"/></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="img/dark/s02-r3.svg"/><img src="img/s02-r3.svg" alt="02 — system map"/></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="img/dark/sysmap-r4.svg"/><img src="img/sysmap-r4.svg" alt="How the projects connect"/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="img/dark/s02-r5.svg"/><img src="img/s02-r5.svg" alt="02 — what i work on"/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="img/dark/work-topics-r5.svg"/><img src="img/work-topics-r5.svg" alt="What I work on"/></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="img/dark/s03-r3.svg"/><img src="img/s03-r3.svg" alt="03 — selected work"/></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="img/dark/projects-r4.svg"/><img src="img/projects-r4.svg" alt="Selected projects"/></picture>
 

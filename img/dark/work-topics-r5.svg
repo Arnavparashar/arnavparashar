@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="384" viewBox="0 0 900 384" role="img" aria-label="what I work on">
+<style>
+.m{font-family:ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace;font-size:12px}
+.fg{fill:#f0f3f6} .mut{fill:#9198a1} .red{fill:#ff5a5f} .grn{fill:#7ee787}
+.cur{animation:b 1.1s steps(1,end) infinite} @keyframes b{0%{opacity:1}50%{opacity:0}}
+</style>
+<rect width="900" height="384" fill="#0d1117"/>
+<rect x="40" y="16" width="820" height="352" rx="6" fill="#151b23" stroke="#2a313b" stroke-width="1"/>
+<line x1="40" x2="860" y1="48" y2="48" stroke="#2a313b" stroke-width="1"/>
+<circle cx="62" cy="32" r="4.5" fill="#ff5a5f"/>
+<circle cx="78" cy="32" r="4.5" fill="#5c6570"/>
+<circle cx="94" cy="32" r="4.5" fill="#5c6570"/>
+<text x="450" y="36" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace" font-size="10.5" fill="#5c6570">~/arnav — zsh</text>
+<text x="64" y="80" class="m red">$</text>
+<text x="80" y="80" class="m fg">arnav --what-i-work-on</text>
+<text x="64" y="112" class="m fg">agents &amp; llm apps</text>
+<rect x="245" y="103" width="9" height="9" fill="#ff5a5f"/>
+<rect x="258" y="103" width="9" height="9" fill="#ff5a5f"/>
+<rect x="271" y="103" width="9" height="9" fill="#ff5a5f"/>
+<rect x="284" y="103" width="9" height="9" fill="#ff5a5f"/>
+<rect x="297" y="103" width="9" height="9" fill="#ff5a5f"/>
+<text x="330" y="112" class="m mut">security-ops agents, text-to-SQL assistant</text>
+<text x="64" y="138" class="m fg">evaluation</text>
+<rect x="245" y="129" width="9" height="9" fill="#ff5a5f"/>
+<rect x="258" y="129" width="9" height="9" fill="#ff5a5f"/>
+<rect x="271" y="129" width="9" height="9" fill="#ff5a5f"/>
+<rect x="284" y="129" width="9" height="9" fill="#ff5a5f"/>
+<rect x="297" y="129" width="9" height="9" fill="#ff5a5f"/>
+<text x="330" y="138" class="m mut">evalforge, owl-harness, LLM benchmarks</text>
+<text x="64" y="164" class="m fg">fine-tuning, models</text>
+<rect x="245" y="155" width="9" height="9" fill="#9198a1"/>
+<rect x="258" y="155" width="9" height="9" fill="#9198a1"/>
+<rect x="271" y="155" width="9" height="9" fill="#9198a1"/>
+<rect x="284" y="155" width="9" height="9" fill="#9198a1"/>
+<rect x="297.5" y="155.5" width="8" height="8" fill="none" stroke="#5c6570" stroke-width="1"/>
+<text x="330" y="164" class="m mut">LLM fine-tuning, embeddings, classical ML</text>
+<text x="64" y="190" class="m fg">data pipelines</text>
+<rect x="245" y="181" width="9" height="9" fill="#9198a1"/>
+<rect x="258" y="181" width="9" height="9" fill="#9198a1"/>
+<rect x="271" y="181" width="9" height="9" fill="#9198a1"/>
+<rect x="284" y="181" width="9" height="9" fill="#9198a1"/>
+<rect x="297.5" y="181.5" width="8" height="8" fill="none" stroke="#5c6570" stroke-width="1"/>
+<text x="330" y="190" class="m mut">training data, ingestion, forecasting</text>
+<text x="64" y="216" class="m fg">shipping</text>
+<rect x="245" y="207" width="9" height="9" fill="#9198a1"/>
+<rect x="258" y="207" width="9" height="9" fill="#9198a1"/>
+<rect x="271" y="207" width="9" height="9" fill="#9198a1"/>
+<rect x="284.5" y="207.5" width="8" height="8" fill="none" stroke="#5c6570" stroke-width="1"/>
+<rect x="297.5" y="207.5" width="8" height="8" fill="none" stroke="#5c6570" stroke-width="1"/>
+<text x="330" y="216" class="m mut">full-stack, docker, aws, ci/cd</text>
+<text x="64" y="258" class="m red">$</text>
+<text x="80" y="258" class="m fg">arnav --status</text>
+<circle cx="68" cy="286" r="4" class="grn"/>
+<text x="80" y="290" class="m fg">building</text>
+<text x="170" y="290" class="m mut">evalforge, an eval platform for LLM apps</text>
+<circle cx="68" cy="312" r="4" class="grn"/>
+<text x="80" y="316" class="m fg">open to</text>
+<text x="170" y="316" class="m mut">SDE · AI engineering · data roles</text>
+<text x="64" y="350" class="m red">$</text>
+<rect x="80" y="339" width="8" height="14" fill="#f0f3f6" class="cur"/>
+</svg>
