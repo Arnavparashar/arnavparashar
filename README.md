@@ -2,6 +2,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="img/dark/header-r4.svg"/><img src="img/header-r4.svg" alt="Arnav Parashar, GenAI & AI Systems Engineer"/></picture>
 
+<a href="https://arnavparashar-portfolio.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/PORTFOLIO-0d1117?style=flat-square&logo=vercel&logoColor=ffffff"/><img src="https://img.shields.io/badge/PORTFOLIO-ffffff?style=flat-square&logo=vercel&logoColor=000000" alt="Portfolio"/></picture></a>
 <a href="https://drive.google.com/file/d/1GzHQ9uWKsvVUwljpnoStHJ-qZZIVXS54/view?usp=sharing"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/RESUME-0d1117?style=flat-square&logo=readdotcv&logoColor=ffffff"/><img src="https://img.shields.io/badge/RESUME-ffffff?style=flat-square&logo=readdotcv&logoColor=000000" alt="Resume"/></picture></a>
 <a href="https://www.linkedin.com/in/arnav-parashar-920212240/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/LINKEDIN-0d1117?style=flat-square&logo=linkedin&logoColor=ffffff"/><img src="https://img.shields.io/badge/LINKEDIN-ffffff?style=flat-square&logo=linkedin&logoColor=000000" alt="LinkedIn"/></picture></a>
 <a href="https://github.com/Arnavparashar?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/REPOSITORIES-0d1117?style=flat-square&logo=github&logoColor=ffffff"/><img src="https://img.shields.io/badge/REPOSITORIES-ffffff?style=flat-square&logo=github&logoColor=000000" alt="Repositories"/></picture></a>
@@ -9,7 +10,7 @@
 </div>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="img/dark/s01-r3.svg"/><img src="img/s01-r3.svg" alt="01 — whoami"/></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="img/dark/whoami-r4.svg"/><img src="img/whoami-r4.svg" alt="About Arnav"/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="img/dark/whoami-r5.svg"/><img src="img/whoami-r5.svg" alt="About Arnav"/></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="img/dark/s02-r3.svg"/><img src="img/s02-r3.svg" alt="02 — system map"/></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="img/dark/sysmap-r4.svg"/><img src="img/sysmap-r4.svg" alt="How the projects connect"/></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="img/dark/s03-r3.svg"/><img src="img/s03-r3.svg" alt="03 — selected work"/></picture>
