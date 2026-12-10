@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="68" viewBox="0 0 900 68" role="img" aria-label="04 — the route">
+<style>
+.m{font-family:ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace;font-size:12px}
+.fg{fill:#0b0d10} .mut{fill:#5b636e} .dim{fill:#9aa3ad} .red{fill:#e5484d} .grn{fill:#1a7f37}
+.b{font-weight:700} .cap{font-size:10.5px;letter-spacing:2px}
+.p{animation:p 2.2s ease-in-out infinite} @keyframes p{0%,100%{opacity:1}50%{opacity:.25}}
+</style>
+<rect width="900" height="68" fill="#ffffff"/>
+<text x="40" y="42" class="red b" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace" font-size="20">04</text>
+<text x="74" y="41" class="mut" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace" font-size="14" letter-spacing="1">— the route</text>
+<line x1="40" x2="860" y1="56" y2="56" stroke="#d8dde3" stroke-width="1"/>
+</svg>

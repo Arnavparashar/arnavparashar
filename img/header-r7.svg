@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="308" viewBox="0 0 900 308" role="img" aria-label="Arnav Parashar, GenAI &amp; AI Systems Engineer">
+<style>
+.m{font-family:ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace;font-size:12px}
+.fg{fill:#0b0d10} .mut{fill:#5b636e} .dim{fill:#9aa3ad} .red{fill:#e5484d} .grn{fill:#1a7f37}
+.b{font-weight:700} .cap{font-size:10.5px;letter-spacing:2px}
+.p{animation:p 2.2s ease-in-out infinite} @keyframes p{0%,100%{opacity:1}50%{opacity:.25}}
+</style>
+<rect width="900" height="308" fill="#ffffff"/>
+<rect x="40" y="16" width="820" height="276" rx="6" fill="#f4f6f8" stroke="#d8dde3" stroke-width="1"/>
+<line x1="40" x2="860" y1="48" y2="48" stroke="#d8dde3" stroke-width="1"/>
+<circle cx="62" cy="32" r="4.5" fill="#e5484d"/>
+<circle cx="78" cy="32" r="4.5" fill="#9aa3ad"/>
+<circle cx="94" cy="32" r="4.5" fill="#9aa3ad"/>
+<text x="450" y="36" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace" font-size="10.5" fill="#9aa3ad">~/arnav — zsh</text>
+<text x="844" y="36" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace" font-size="10.5" fill="#9aa3ad">v2026.12</text>
+<text x="64" y="80" class="m red">$</text>
+<text x="80" y="80" class="m fg">cat ~/.profile</text>
+<text x="64" y="126" class="fg b" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace" font-size="34">Arnav Parashar</text>
+<text x="64" y="158" class="mut" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace" font-size="13">GenAI &amp; AI systems engineer. I build agents, retrieval</text>
+<text x="64" y="178" class="mut" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace" font-size="13">pipelines, and the evals that prove they work.</text>
+<text x="64" y="216" class="m dim cap">ROLE</text>
+<text x="64" y="236" class="m fg">GenAI &amp; AI Systems Eng.</text>
+<text x="264" y="216" class="m dim cap">NOW</text>
+<text x="264" y="236" class="m fg">Senior Analyst @ EY</text>
+<text x="464" y="216" class="m dim cap">PREV</text>
+<text x="464" y="236" class="m fg">GenAI Intern @ Titan</text>
+<text x="664" y="216" class="m dim cap">BASE</text>
+<text x="664" y="236" class="m fg">VIT Vellore · B.Tech IT</text>
+<circle cx="68" cy="266" r="4" class="grn p"/>
+<text x="80" y="270" class="m fg">STATUS — SHIPPING AGENTIC SYSTEMS</text>
+</svg>

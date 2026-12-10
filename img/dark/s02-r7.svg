@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="68" viewBox="0 0 900 68" role="img" aria-label="02 — what i work on">
+<style>
+.m{font-family:ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace;font-size:12px}
+.fg{fill:#f0f3f6} .mut{fill:#9198a1} .dim{fill:#5c6570} .red{fill:#ff5a5f} .grn{fill:#7ee787}
+.b{font-weight:700} .cap{font-size:10.5px;letter-spacing:2px}
+.p{animation:p 2.2s ease-in-out infinite} @keyframes p{0%,100%{opacity:1}50%{opacity:.25}}
+</style>
+<rect width="900" height="68" fill="#0d1117"/>
+<text x="40" y="42" class="red b" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace" font-size="20">02</text>
+<text x="74" y="41" class="mut" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace" font-size="14" letter-spacing="1">— what i work on</text>
+<line x1="40" x2="860" y1="56" y2="56" stroke="#2a313b" stroke-width="1"/>
+</svg>

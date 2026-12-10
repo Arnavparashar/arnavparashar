@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" role="img" aria-label="About Arnav">
+<style>
+.m{font-family:ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace;font-size:12px}
+.fg{fill:#0b0d10} .mut{fill:#5b636e} .dim{fill:#9aa3ad} .red{fill:#e5484d} .grn{fill:#1a7f37}
+.b{font-weight:700} .cap{font-size:10.5px;letter-spacing:2px}
+.p{animation:p 2.2s ease-in-out infinite} @keyframes p{0%,100%{opacity:1}50%{opacity:.25}}
+</style>
+<rect width="900" height="300" fill="#ffffff"/>
+<rect x="40" y="16" width="820" height="268" rx="6" fill="#f4f6f8" stroke="#d8dde3" stroke-width="1"/>
+<line x1="40" x2="860" y1="48" y2="48" stroke="#d8dde3" stroke-width="1"/>
+<circle cx="62" cy="32" r="4.5" fill="#e5484d"/>
+<circle cx="78" cy="32" r="4.5" fill="#9aa3ad"/>
+<circle cx="94" cy="32" r="4.5" fill="#9aa3ad"/>
+<text x="450" y="36" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace" font-size="10.5" fill="#9aa3ad">~/arnav — zsh</text>
+<text x="64" y="80" class="m red">$</text>
+<text x="80" y="80" class="m fg">cat about.md</text>
+<text x="64" y="112" class="m fg">I build software and AI systems end to end, from data pipelines and ML</text>
+<text x="64" y="132" class="m fg">models to LLM agents and production services.</text>
+<text x="64" y="164" class="m fg">At EY, I work on agentic AI for security operations, fine-tuning and</text>
+<text x="64" y="184" class="m fg">benchmarking LLMs. At Titan, I took a Text-to-SQL assistant for Tanishq</text>
+<text x="64" y="204" class="m fg">from concept to live in three months, on AWS.</text>
+<text x="64" y="236" class="m fg">On my own: Owl Harness, for benchmarking LLMs, and Evalforge, a</text>
+<text x="64" y="256" class="m fg">full-stack LLM evaluation platform.</text>
+<text x="640" y="112" class="m dim cap">FOCUS</text>
+<text x="640" y="130" class="m fg">agents · fine-tuning · evals</text>
+<text x="640" y="156" class="m dim cap">ALSO</text>
+<text x="640" y="174" class="m fg">RAG · NL-to-SQL · pipelines</text>
+<text x="640" y="200" class="m dim cap">CLOUD</text>
+<text x="640" y="218" class="m fg">AWS · Azure OpenAI</text>
+<text x="640" y="244" class="m dim cap">OPEN TO</text>
+<text x="640" y="262" class="m fg">AI engineering roles</text>
+<line x1="616" x2="616" y1="64" y2="268" stroke="#d8dde3" stroke-width="1"/>
+</svg>

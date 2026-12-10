@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="174" viewBox="0 0 900 174" role="img" aria-label="Current status">
+<style>
+.m{font-family:ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace;font-size:12px}
+.fg{fill:#0b0d10} .mut{fill:#5b636e} .dim{fill:#9aa3ad} .red{fill:#e5484d} .grn{fill:#1a7f37}
+.b{font-weight:700} .cap{font-size:10.5px;letter-spacing:2px}
+.p{animation:p 2.2s ease-in-out infinite} @keyframes p{0%,100%{opacity:1}50%{opacity:.25}}
+</style>
+<rect width="900" height="174" fill="#ffffff"/>
+<rect x="40" y="16" width="820" height="142" rx="6" fill="#f4f6f8" stroke="#d8dde3" stroke-width="1"/>
+<line x1="40" x2="860" y1="48" y2="48" stroke="#d8dde3" stroke-width="1"/>
+<circle cx="62" cy="32" r="4.5" fill="#e5484d"/>
+<circle cx="78" cy="32" r="4.5" fill="#9aa3ad"/>
+<circle cx="94" cy="32" r="4.5" fill="#9aa3ad"/>
+<text x="450" y="36" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace" font-size="10.5" fill="#9aa3ad">~/arnav — zsh</text>
+<text x="64" y="80" class="m red">$</text>
+<text x="80" y="80" class="m fg">arnav --contact</text>
+<circle cx="68" cy="108" r="4" class="grn p"/>
+<text x="80" y="112" class="m fg">STATUS — BUILDING</text>
+<text x="836" y="112" class="m fg" text-anchor="end">linkedin.com/in/arnav-parashar</text>
+<text x="80" y="132" class="m mut">open to conversations about agents, evals, and enterprise AI</text>
+<text x="836" y="132" class="m mut" text-anchor="end">© 2026 Arnav Parashar</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="232" viewBox="0 0 900 232" role="img" aria-label="Technical stack">
+<style>
+.m{font-family:ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace;font-size:12px}
+.fg{fill:#f0f3f6} .mut{fill:#9198a1} .dim{fill:#5c6570} .red{fill:#ff5a5f} .grn{fill:#7ee787}
+.b{font-weight:700} .cap{font-size:10.5px;letter-spacing:2px}
+.p{animation:p 2.2s ease-in-out infinite} @keyframes p{0%,100%{opacity:1}50%{opacity:.25}}
+</style>
+<rect width="900" height="232" fill="#0d1117"/>
+<rect x="40" y="16" width="820" height="200" rx="6" fill="#151b23" stroke="#2a313b" stroke-width="1"/>
+<line x1="40" x2="860" y1="48" y2="48" stroke="#2a313b" stroke-width="1"/>
+<circle cx="62" cy="32" r="4.5" fill="#ff5a5f"/>
+<circle cx="78" cy="32" r="4.5" fill="#5c6570"/>
+<circle cx="94" cy="32" r="4.5" fill="#5c6570"/>
+<text x="450" y="36" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace" font-size="10.5" fill="#5c6570">~/arnav — zsh</text>
+<text x="64" y="80" class="m red">$</text>
+<text x="80" y="80" class="m fg">arnav --stack</text>
+<text x="64" y="112" class="m dim cap">GENAI</text>
+<text x="180" y="112" class="m fg" xml:space="preserve" style="white-space:pre">LangChain  <tspan class="dim">·</tspan>  LangGraph  <tspan class="dim">·</tspan>  Azure OpenAI  <tspan class="dim">·</tspan>  Hugging Face  <tspan class="dim">·</tspan>  Ollama  <tspan class="dim">·</tspan>  RAG</text>
+<text x="64" y="138" class="m dim cap">ML / DATA</text>
+<text x="180" y="138" class="m fg" xml:space="preserve" style="white-space:pre">scikit-learn  <tspan class="dim">·</tspan>  PyTorch  <tspan class="dim">·</tspan>  pandas  <tspan class="dim">·</tspan>  LSTM  <tspan class="dim">·</tspan>  Streamlit  <tspan class="dim">·</tspan>  SQL</text>
+<text x="64" y="164" class="m dim cap">SOFTWARE</text>
+<text x="180" y="164" class="m fg" xml:space="preserve" style="white-space:pre">Python  <tspan class="dim">·</tspan>  TypeScript  <tspan class="dim">·</tspan>  React  <tspan class="dim">·</tspan>  Next.js  <tspan class="dim">·</tspan>  Flask  <tspan class="dim">·</tspan>  Tailwind</text>
+<text x="64" y="190" class="m dim cap">INFRA</text>
+<text x="180" y="190" class="m fg" xml:space="preserve" style="white-space:pre">AWS  <tspan class="dim">·</tspan>  Docker  <tspan class="dim">·</tspan>  MongoDB  <tspan class="dim">·</tspan>  SQLite  <tspan class="dim">·</tspan>  Git  <tspan class="dim">·</tspan>  Kubernetes</text>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="398" viewBox="0 0 900 398" role="img" aria-label="Experience timeline">
+<style>
+.m{font-family:ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace;font-size:12px}
+.fg{fill:#f0f3f6} .mut{fill:#9198a1} .dim{fill:#5c6570} .red{fill:#ff5a5f} .grn{fill:#7ee787}
+.b{font-weight:700} .cap{font-size:10.5px;letter-spacing:2px}
+.p{animation:p 2.2s ease-in-out infinite} @keyframes p{0%,100%{opacity:1}50%{opacity:.25}}
+</style>
+<rect width="900" height="398" fill="#0d1117"/>
+<rect x="40" y="16" width="820" height="366" rx="6" fill="#151b23" stroke="#2a313b" stroke-width="1"/>
+<line x1="40" x2="860" y1="48" y2="48" stroke="#2a313b" stroke-width="1"/>
+<circle cx="62" cy="32" r="4.5" fill="#ff5a5f"/>
+<circle cx="78" cy="32" r="4.5" fill="#5c6570"/>
+<circle cx="94" cy="32" r="4.5" fill="#5c6570"/>
+<text x="450" y="36" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace" font-size="10.5" fill="#5c6570">~/arnav — zsh</text>
+<text x="64" y="80" class="m red">$</text>
+<text x="80" y="80" class="m fg">git log --career</text>
+<line x1="172" x2="172" y1="112" y2="334" stroke="#2a313b" stroke-width="1.5"/>
+<text x="64" y="116" class="m red" font-size="11" letter-spacing="1">JUL 2026 —</text>
+<text x="64" y="132" class="m red" font-size="11" letter-spacing="1">PRESENT</text>
+<circle cx="172" cy="112" r="5" class="red p"/>
+<text x="196" y="116" class="fg b" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace" font-size="13.5">Senior Analyst, Technology Consulting — EY</text>
+<text x="196" y="138" class="m mut">Agentic AI for security operations, as part of the R&amp;D team.</text>
+<text x="196" y="156" class="m mut">LLM fine-tuning and benchmarking, and the data pipelines behind them.</text>
+<text x="64" y="190" class="m mut" font-size="11" letter-spacing="1">JAN 2026 —</text>
+<text x="64" y="206" class="m mut" font-size="11" letter-spacing="1">JUN 2026</text>
+<circle cx="172" cy="186" r="4" class="fg"/>
+<text x="196" y="190" class="fg b" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace" font-size="13.5">GenAI Intern — Titan</text>
+<text x="196" y="212" class="m mut">Text-to-SQL for Tanishq's internal analytics teams.</text>
+<text x="196" y="230" class="m mut">LLMs benchmarked on enterprise schemas; deployed on AWS with Docker.</text>
+<text x="64" y="264" class="m mut" font-size="11" letter-spacing="1">MAY 2025 —</text>
+<text x="64" y="280" class="m mut" font-size="11" letter-spacing="1">JUL 2025</text>
+<circle cx="172" cy="260" r="4" class="fg"/>
+<text x="196" y="264" class="fg b" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace" font-size="13.5">Data Science Intern — SlashCurate</text>
+<text x="196" y="286" class="m mut">Merchant churn analysis and forecasting workflows.</text>
+<text x="196" y="304" class="m mut">Feature engineering, model evaluation, behavioral analysis.</text>
+<text x="64" y="338" class="m mut" font-size="11" letter-spacing="1">EDU</text>
+<circle cx="172" cy="334" r="4" class="fg"/>
+<text x="196" y="338" class="fg b" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace" font-size="13.5">B.Tech, Information Technology — VIT Vellore</text>
+<text x="196" y="360" class="m mut">Where most of the projects above started.</text>
+</svg>

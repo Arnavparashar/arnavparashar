@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="492" viewBox="0 0 900 492" role="img" aria-label="Selected projects">
+<style>
+.m{font-family:ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace;font-size:12px}
+.fg{fill:#0b0d10} .mut{fill:#5b636e} .dim{fill:#9aa3ad} .red{fill:#e5484d} .grn{fill:#1a7f37}
+.b{font-weight:700} .cap{font-size:10.5px;letter-spacing:2px}
+.p{animation:p 2.2s ease-in-out infinite} @keyframes p{0%,100%{opacity:1}50%{opacity:.25}}
+</style>
+<rect width="900" height="492" fill="#ffffff"/>
+<rect x="40" y="16" width="820" height="460" rx="6" fill="#f4f6f8" stroke="#d8dde3" stroke-width="1"/>
+<line x1="40" x2="860" y1="48" y2="48" stroke="#d8dde3" stroke-width="1"/>
+<circle cx="62" cy="32" r="4.5" fill="#e5484d"/>
+<circle cx="78" cy="32" r="4.5" fill="#9aa3ad"/>
+<circle cx="94" cy="32" r="4.5" fill="#9aa3ad"/>
+<text x="450" y="36" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace" font-size="10.5" fill="#9aa3ad">~/arnav — zsh</text>
+<text x="64" y="80" class="m red">$</text>
+<text x="80" y="80" class="m fg">ls -l ~/projects</text>
+<text x="64" y="116" class="m red">01</text>
+<text x="96" y="116" class="fg b" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace" font-size="13.5">Evalforge</text>
+<text x="836" y="116" class="m dim" text-anchor="end">2026</text>
+<text x="96" y="138" class="m mut">Eval-first platform for LLM apps: tracing SDK, versioned datasets, code and</text>
+<text x="96" y="156" class="m mut">LLM-judge scorers, and experiment comparisons that flag regressions.</text>
+<text x="96" y="178" class="m dim cap" style="letter-spacing:1px">PYTHON · FASTAPI · POSTGRES · REDIS · NEXT.JS</text>
+<line x1="64" x2="836" y1="194" y2="194" stroke="#d8dde3" stroke-width="1" stroke-dasharray="2 4"/>
+<text x="64" y="208" class="m red">02</text>
+<text x="96" y="208" class="fg b" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace" font-size="13.5">Owl Harness</text>
+<text x="836" y="208" class="m dim" text-anchor="end">2026</text>
+<text x="96" y="230" class="m mut">Benchmarks LLMs and classifiers on your own data under one evaluation standard:</text>
+<text x="96" y="248" class="m mut">hashed datasets, deterministic runs, confidence intervals, significance tests.</text>
+<text x="96" y="270" class="m dim cap" style="letter-spacing:1px">PYTHON · OLLAMA · HUGGING FACE · OPENAI-COMPATIBLE</text>
+<line x1="64" x2="836" y1="286" y2="286" stroke="#d8dde3" stroke-width="1" stroke-dasharray="2 4"/>
+<text x="64" y="300" class="m red">03</text>
+<text x="96" y="300" class="fg b" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace" font-size="13.5">Persona-Driven Document Intelligence</text>
+<text x="836" y="300" class="m dim" text-anchor="end">2025</text>
+<text x="96" y="322" class="m mut">Adobe India Hackathon 2025. Ranks the PDF sections that matter for a</text>
+<text x="96" y="340" class="m mut">persona and a job-to-be-done, using sentence-transformer embeddings.</text>
+<text x="96" y="362" class="m dim cap" style="letter-spacing:1px">PYTHON · SENTENCE-TRANSFORMERS · PYMUPDF</text>
+<line x1="64" x2="836" y1="378" y2="378" stroke="#d8dde3" stroke-width="1" stroke-dasharray="2 4"/>
+<text x="64" y="392" class="m red">04</text>
+<text x="96" y="392" class="fg b" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace" font-size="13.5">MediAI</text>
+<text x="836" y="392" class="m dim" text-anchor="end">2025</text>
+<text x="96" y="414" class="m mut">Predicts likely conditions from symptoms, suggests medicines, and tracks</text>
+<text x="96" y="432" class="m mut">health goals on a personal dashboard.</text>
+<text x="96" y="454" class="m dim cap" style="letter-spacing:1px">PYTHON · FLASK · SCIKIT-LEARN · SQLITE</text>
+</svg>
